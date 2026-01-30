@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Multiple Options Redirect</title>
+</head>
+<body>
+
+<h2>Choose a website:</h2>
+
+<input type="radio" name="site" value="\Abdulahad\elder dust book.docx"> THE ELDER DUST(BOOK)<br>
+<input type="radio" name="site" value="\Abdulahad\ZOMBIE (AutoRecovered).docx">ZOMBIE(BOOK) <br>
+<input type="radio" name="site" value="c:\Users\Malix\Downloads\grifthpatchMAZEGAME.sb3"> MAZE(GAME)<br>
+
+
+<button onclick="openSite()">Open Website</button>
+
+<script>
+function openSite() {
+  let options = document.getElementsByName("site");
+
+  for (let i = 0; i < options.length; i++) {
+    if (options[i].checked) {
+      window.location.href = options[i].value;
+      return;
+    }
+  }
+  alert("Please select an option first!");
+}
+</script>
+
+</body>
+</html>
